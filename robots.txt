@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://creatorstack.pages.dev/sitemap.xml
+Sitemap: https://creatorstack-3bi.pages.dev/sitemap.xml
