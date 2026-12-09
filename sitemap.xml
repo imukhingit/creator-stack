@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://creatorstack-3bi.pages.dev/</loc><lastmod>2026-12-03</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://creatorstack-3bi.pages.dev/</loc><lastmod>2026-12-07</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
   <url><loc>https://creatorstack-3bi.pages.dev/about.html</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://creatorstack-3bi.pages.dev/contact.html</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://creatorstack-3bi.pages.dev/privacy.html</loc><lastmod>2026-12-03</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
@@ -10,7 +10,7 @@
   <url><loc>https://creatorstack-3bi.pages.dev/categories/website-builders.html</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://creatorstack-3bi.pages.dev/categories/crm-sales.html</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://creatorstack-3bi.pages.dev/categories/invoicing-accounting.html</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://creatorstack-3bi.pages.dev/categories/course-community.html</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://creatorstack-3bi.pages.dev/categories/course-community.html</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://creatorstack-3bi.pages.dev/categories/all-in-one-tools.html</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://creatorstack-3bi.pages.dev/articles/kit-vs-mailchimp.html</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://creatorstack-3bi.pages.dev/articles/beehiiv-vs-substack.html</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
@@ -28,4 +28,5 @@
   <url><loc>https://creatorstack-3bi.pages.dev/articles/semrush-vs-ahrefs-small-business.html</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://creatorstack-3bi.pages.dev/articles/best-all-in-one-business-tools-creators.html</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://creatorstack-3bi.pages.dev/articles/best-invoicing-software-freelancers.html</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://creatorstack-3bi.pages.dev/articles/best-online-course-platform-beginners.html</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 </urlset>
